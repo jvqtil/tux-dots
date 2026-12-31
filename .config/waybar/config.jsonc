@@ -1,0 +1,64 @@
+// -*- mode: jsonc -*-
+{
+    "position": "top",
+    "height": 16,
+    "spacing": 4,
+    "modules-left": [
+    	"mango/layout",
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "network",
+        "battery",
+        "clock",
+        "tray",
+    ],
+    "mango/layout": {
+        "format-T":  "◧ Tile",
+        "format-RT": "◨ Right Tile",
+        "format-CT": "◫ Center Tile",
+        "format-VT": "⬒ Vertical Tile",
+        "format-S":  "⬌ Scroller",
+        "format-VS": "⬍ Vertical Scroller",
+        "format-M":  "▣ Monocle",
+        "format-K":  "◰ Deck",
+        "format-VK": "⬓ Vertical Deck",
+        "format-G":  "⊞ Grid",
+        "format-VG": "⊟ Vertical Grid",
+        "format-F":  "⚏ Fair",
+        "format-VF": "☰ Vertical Fair",
+        "format-DW": "◲ Dwindle",
+    },
+    "pulseaudio": {
+    	"scroll-step": 1,
+        "format": "{volume} {icon}  {format_source}",
+        "format-bluetooth": " {volume} {icon}  {format_source}",
+        "format-bluetooth-muted": " {volume} {icon}  {format_source}",
+        "format-muted": "󰝟 {format_source}",
+        "format-source": "{volume} ",
+        "format-source-muted": "",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+        "on-click-right": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+    },
+    "network": {
+        "format-wifi": "{essid} ({signalStrength}%)",
+        "format-ethernet": "{ipaddr}",
+        "format-disconnected": "Disconnected ⚠",
+    },
+    "battery": {
+        "format": "{capacity} ",
+        "format-plugged": "{capacity} ",
+        "format-charging": "{capacity} ",
+    },
+    "clock": {
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "format-alt": "{:%Y-%m-%d}",
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10,
+    },
+}
