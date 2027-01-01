@@ -8,6 +8,8 @@
 - hyprtoolkit
 - btop
 
+- chrome theme
+
 ### Additional
 #### emacs
 - uses custom version of [gruber-darker by rexim](https://github.com/rexim/gruber-darker-theme), styled for the setup.
@@ -30,19 +32,22 @@
 - `super+n` to switch layouts
 - `alt+backslash` to toggle floating
 - `alt+shift+q` to kill window
-
+<hr></hr>
 - `super+r` to reload config
 - `super+shift+e` to quit mangowm
-
+<hr></hr>
 - `alt+return` to open terminal (foot)
 - `alt+grave` to open appfinder (fuzzel)
 - `printscreen` to perform a screenshot using hyprscreenshot (if installed)
-
-* check additional bindings in `~/.config/mango/config.conf`
+<hr></hr>
+check additional bindings in `~/.config/mango/config.conf`
 
 ##### waybar
 - i couldn't find good config for mangowm, so i made my own. uses nerd fonts icons
 
+##### chrome theme
+- only tested on [helium](https://helium.computer/). might act weird on google chrome and other browsers.
+- tried to make it in-style with emacs, foot, fuzzel and other applications. might also look strange. if you have anything to add / change - open a pr.
 
 ##### etc
 - i've tried to make whole setup be in one style. hope yall enjoy it

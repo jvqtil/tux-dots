@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "tux-dots",
+  "version": "1.0",
+  "theme": {
+    "colors": {
+      "frame": [
+        24,
+        24,
+        24
+      ],
+      "frame_inactive": [
+        24,
+        24,
+        24
+      ],
+      "toolbar": [
+        24,
+        24,
+        24
+      ],
+      "background_tab": [
+        24,
+        24,
+        24
+      ],
+      "background_tab_inactive": [
+        24,
+        24,
+        24
+      ],
+      "tab_text": [
+        241,
+        243,
+        244
+      ],
+      "tab_background_text": [
+        154,
+        160,
+        166
+      ],
+      "tab_background_text_inactive": [
+        154,
+        160,
+        166
+      ],
+      "bookmark_text": [
+        218,
+        220,
+        224
+      ],
+      "toolbar_button_icon": [
+        218,
+        220,
+        224
+      ]
+    }
+  }
+}
