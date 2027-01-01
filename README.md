@@ -18,27 +18,34 @@
 #### mangowm
 - its an incredible wm I found out about a couple of days ago. config may contain mistakes, but should run fine. if you have anything to add / fix - open a pr to this repo.
 ##### bindings
-- `alt+arrows` to switch focus
-- `alt+shift+arrows` to move windows
+simply understand this:
+- ctrl is about windows.
+- super is about workspaces.
+- alt is about everything else.
+---
+- `ctrl+arrows` to switch focus
+- `ctrl+shift+arrows` to move windows
 - `alt+mouse_left` to move windows with mouse
-- `super+shift+arrows` to move windows to other monitors
-- `ctrl+left|right` to switch workspaces
-- `ctrl+1-9` to switch workspaces
-- `ctrl+super+left|right` to move workspaces
-- `super+1-9` to move workspace and focus it
+- `super+shift+arrows` to move windows between monitors
 - `ctrl+alt+arrows` to resize windows
 - `alt+mouse_right` to resize windows with mouse
-- `super|alt+tab` to open overflow / window switcher
+---
+- `super+shift+1-9` to move window to another workspace
+- `super+left|right` to switch workspaces
+- `super+1-9` to switch workspaces
+- `ctrl+super+left|right` to move workspaces
+- `super+tab` to open workspaces overflow
+- `alt+tab` to open window switcher
+---
 - `super+n` to switch layouts
 - `alt+backslash` to toggle floating
 - `alt+shift+q` to kill window
----
-- `super+r` to reload config
-- `super+shift+e` to quit mangowm
----
 - `alt+return` to open terminal (foot)
 - `alt+grave` to open appfinder (fuzzel)
 - `printscreen` to perform a screenshot using hyprscreenshot (if installed)
+---
+- `super+r` to reload config
+- `super+shift+e` to quit mangowm
 ---
 check additional bindings in `~/.config/mango/config.conf`
 
