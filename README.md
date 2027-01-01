@@ -42,13 +42,13 @@
 ---
 check additional bindings in `~/.config/mango/config.conf`
 
-##### waybar
+#### waybar
 - i couldn't find good config for mangowm, so i made my own. uses nerd fonts icons
 
-##### chrome theme
+#### chrome theme
 - only tested on [helium](https://helium.computer/). might act weird on google chrome and other browsers.
 - tried to make it in-style with emacs, foot, fuzzel and other applications. might also look strange. if you have anything to add / change - open a pr.
 
-##### etc
+### P.S.
 - i've tried to make whole setup be in one style. hope yall enjoy it
 - not sure i'll update this repo, but i'll surely review all issues and prs
