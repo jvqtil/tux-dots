@@ -388,6 +388,12 @@
 
    ;;;;; Proof General
    `(proof-locked-face ((t (:background ,gruber-darker-niagara-2))))
+
+   ;;;;; Help binds in echo area
+   `(help-key-binding ((t (:background unspecified
+                           :foreground ,gruber-darker-yellow
+                           :box nil
+                           :weight bold))))
    ))
 
 ;;;###autoload
