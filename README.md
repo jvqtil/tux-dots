@@ -32,14 +32,14 @@
 - `super+n` to switch layouts
 - `alt+backslash` to toggle floating
 - `alt+shift+q` to kill window
-<hr></hr>
+---
 - `super+r` to reload config
 - `super+shift+e` to quit mangowm
-<hr></hr>
+---
 - `alt+return` to open terminal (foot)
 - `alt+grave` to open appfinder (fuzzel)
 - `printscreen` to perform a screenshot using hyprscreenshot (if installed)
-<hr></hr>
+---
 check additional bindings in `~/.config/mango/config.conf`
 
 ##### waybar
