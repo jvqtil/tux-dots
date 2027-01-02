@@ -19,9 +19,9 @@
 - its an incredible wm I found out about a couple of days ago. config may contain mistakes, but should run fine. if you have anything to add / fix - open a pr to this repo.
 ##### bindings
 simply understand this:
-- ctrl is about windows.
-- super is about workspaces.
-- alt is about everything else.
+- `ctrl` is about windows.
+- `super` is about workspaces.
+- `alt` is about pretty much everything else.
 ---
 - `ctrl+arrows` to switch focus
 - `ctrl+shift+arrows` to move windows
