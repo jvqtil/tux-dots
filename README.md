@@ -47,6 +47,8 @@ simply understand this:
 - `super+r` to reload config
 - `super+shift+e` to quit mangowm
 ---
+- touchpad gestures also work! try 3-fingers swipes
+---
 check additional bindings in `~/.config/mango/config.conf`
 
 #### waybar
